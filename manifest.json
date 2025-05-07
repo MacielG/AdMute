@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "AdMute",
+  "version": "1.0.0",
+  "description": "Silencia automaticamente os anúncios do YouTube.",
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "*://www.youtube.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "default_locale": "pt_BR"
+}

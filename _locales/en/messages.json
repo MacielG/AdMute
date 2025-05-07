@@ -1,0 +1,22 @@
+{
+  "extName": {"message": "AdMute"},
+  "extDesc": {"message": "Automatically mute YouTube ads"},
+  "status": {"message": "Status:"},
+  "waiting": {"message": "Waiting..."},
+  "notRecognized": {"message": "Ad not recognized?"},
+  "feedbackThanks": {"message": "Thanks for your feedback! We'll improve detection."},
+  "mutedAds": {"message": "Muted ads:"},
+  "skippedAds": {"message": "Skipped ads:"},
+  "blockedBanners": {"message": "Blocked banners:"},
+  "resetStats": {"message": "Reset statistics"},
+  "enableAllExtras": {"message": "Enable all extra features"},
+  "autoSkip": {"message": "Auto-skip ads"},
+  "blockBanners": {"message": "Block banners/overlays"},
+  "showStats": {"message": "Show ad statistics"},
+  "forceDark": {"message": "Force dark mode"},
+  "customVolume": {"message": "Custom volume after ad"},
+  "extraNotify": {"message": "Extra sound/visual notification"},
+  "whitelist": {"message": "Exceptions list (whitelist)"},
+  "openYoutube": {"message": "Open a YouTube video to use AdMute."},
+  "adMuted": {"message": "Ad detected and muted!"}
+}

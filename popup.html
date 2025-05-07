@@ -1,0 +1,120 @@
+<!-- Popup da extensão Chrome: carrega a tela inicial do app (Next.js exportado ou estático) -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdMute</title>
+  <link rel="icon" href="favicon.ico">
+  <style>
+    body {
+      margin: 0;
+      min-width: 350px;
+      min-height: 220px;
+      background: #18181b;
+      color: #f4f4f5;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+    }
+    #admute-feedback {
+      background: #27272a;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px #0002;
+      padding: 24px 20px 16px 20px;
+      margin-top: 32px;
+      width: 90%;
+      max-width: 350px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    #admute-status {
+      font-size: 1.1rem;
+      margin-bottom: 18px;
+      color: #a3e635;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    #admute-status-text {
+      color: #fbbf24;
+      font-weight: 700;
+    }
+    #admute-report-btn {
+      background: linear-gradient(90deg, #fbbf24 0%, #a3e635 100%);
+      color: #18181b;
+      border: none;
+      border-radius: 8px;
+      padding: 10px 22px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-bottom: 10px;
+      transition: filter 0.2s;
+      box-shadow: 0 1px 4px #0001;
+    }
+    #admute-report-btn:hover {
+      filter: brightness(1.1);
+    }
+    #admute-feedback-msg {
+      color: #22d3ee;
+      margin-top: 8px;
+      font-size: 0.98rem;
+      min-height: 20px;
+      text-align: center;
+    }
+    .admute-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-top: 24px;
+      margin-bottom: 0;
+      letter-spacing: 1px;
+      color: #a3e635;
+      text-shadow: 0 2px 8px #0003;
+    }
+    .admute-desc {
+      font-size: 1rem;
+      color: #d4d4d8;
+      margin-bottom: 0;
+      margin-top: 6px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1 class="admute-title" id="admute-title"></h1>
+  <p class="admute-desc" id="admute-desc"></p>
+  <div id="admute-emoji-container" style="display:none; justify-content:center; align-items:center; margin-bottom: 10px;">
+    <span id="admute-emoji" style="font-size: 2.5rem; transition: transform 0.3s;">🔇</span>
+  </div>
+  <div id="admute-feedback">
+    <p id="admute-status"><span id="admute-status-label"></span> <span id="admute-status-text"></span></p>
+    <button id="admute-report-btn"></button>
+    <div id="admute-feedback-msg"></div>
+  </div>
+  <div id="admute-stats-box" style="display:none; background:#23232b; color:#a3e635; border-radius:8px; margin:18px 0 0 0; padding:12px 10px; font-size:1rem; width:90%; max-width:350px; text-align:center; box-shadow:0 1px 4px #0002;">
+    <div><b id="admute-stats-mutados-label"></b> <span id="admute-stats-mutados">0</span></div>
+    <div><b id="admute-stats-pulados-label"></b> <span id="admute-stats-pulados">0</span></div>
+    <div><b id="admute-stats-banners-label"></b> <span id="admute-stats-banners">0</span></div>
+    <button id="admute-stats-reset"></button>
+  </div>
+  <div id="admute-options" style="margin-top: 18px; width: 100%; text-align: center;">
+    <label id="admute-extras-all-label" style="display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 1rem; color: #d4d4d8;">
+      <input type="checkbox" id="admute-extras-all" style="accent-color: #a3e635; width: 18px; height: 18px;" />
+      <span id="admute-extras-all-text"></span>
+    </label>
+    <div id="admute-extras-list" style="margin-top: 10px; text-align: left; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding-left: 20px;">
+      <label><input type="checkbox" class="admute-extra" id="admute-auto-skip" /> <span id="admute-auto-skip-label"></span></label>
+      <label><input type="checkbox" class="admute-extra" id="admute-block-banners" /> <span id="admute-block-banners-label"></span></label>
+      <label><input type="checkbox" class="admute-extra" id="admute-stats" /> <span id="admute-stats-label"></span></label>
+      <label><input type="checkbox" class="admute-extra" id="admute-darkmode" /> <span id="admute-darkmode-label"></span></label>
+      <label><input type="checkbox" class="admute-extra" id="admute-custom-volume" /> <span id="admute-custom-volume-label"></span></label>
+      <label><input type="checkbox" class="admute-extra" id="admute-extra-notify" /> <span id="admute-extra-notify-label"></span></label>
+      <label><input type="checkbox" class="admute-extra" id="admute-whitelist" /> <span id="admute-whitelist-label"></span></label>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

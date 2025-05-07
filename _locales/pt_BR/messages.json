@@ -1,0 +1,22 @@
+{
+  "extName": {"message": "AdMute"},
+  "extDesc": {"message": "Silencie anúncios do YouTube automaticamente"},
+  "status": {"message": "Status:"},
+  "waiting": {"message": "Aguardando..."},
+  "notRecognized": {"message": "Não reconheceu anúncio?"},
+  "feedbackThanks": {"message": "Obrigado pelo feedback! Vamos melhorar o reconhecimento."},
+  "mutedAds": {"message": "Anúncios mutados:"},
+  "skippedAds": {"message": "Anúncios pulados:"},
+  "blockedBanners": {"message": "Banners bloqueados:"},
+  "resetStats": {"message": "Zerar estatísticas"},
+  "enableAllExtras": {"message": "Ativar todas as funcionalidades extras"},
+  "autoSkip": {"message": "Auto-pular anúncios"},
+  "blockBanners": {"message": "Bloquear banners/overlays"},
+  "showStats": {"message": "Mostrar estatísticas de anúncios"},
+  "forceDark": {"message": "Forçar modo escuro"},
+  "customVolume": {"message": "Volume personalizado após anúncio"},
+  "extraNotify": {"message": "Notificação sonora/visual extra"},
+  "whitelist": {"message": "Lista de exceções (whitelist)"},
+  "openYoutube": {"message": "Abra um vídeo do YouTube para usar o AdMute."},
+  "adMuted": {"message": "Anúncio detectado e mutado!"}
+}
