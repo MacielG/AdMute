@@ -6,7 +6,11 @@
   "permissions": [
     "tabs",
     "activeTab",
-    "webRequest"
+    "webRequest",
+    "storage",
+    "scripting",
+    "webNavigation",
+    "notifications"
   ],
   "host_permissions": [
     "*://www.youtube.com/*"
