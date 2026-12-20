@@ -99,16 +99,6 @@ window.addEventListener('DOMContentLoaded', function() {
   const debugBox = document.querySelector('div[style*="Forçar salvar"]');
   if (debugBox) debugBox.remove();
 
-  // Botão de feedback
-  const reportBtn = document.getElementById('admute-report-btn');
-  if (reportBtn) {
-    reportBtn.onclick = function() {
-      chrome.runtime.sendMessage({ type: 'admute-feedback', feedback: 'not-detected' }, function(response) {
-        document.getElementById('admute-feedback-msg').textContent = 'Obrigado pelo feedback! Vamos melhorar o reconhecimento.';
-      });
-    };
-  }
-
   // Preferências do usuário
   function saveOption(key, value) {
     if (typeof chrome !== 'undefined' && chrome.storage && chrome.storage.local) {
